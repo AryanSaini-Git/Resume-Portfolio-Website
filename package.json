@@ -2,13 +2,13 @@
   "name": "aryan-saini-resume",
   "private": true,
   "version": "1.0.0",
+  "homepage": "https://aryansaini-git.github.io/Resume-Portfolio-Website/",
   "type": "module",
   "scripts": {
-     "dev": "vite",
+    "dev": "vite",
     "build": "vite build",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist",
-    "homepage": "https://aryansaini-git.github.io/Resume-Portfolio-Website/"
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "react": "^18.2.0",

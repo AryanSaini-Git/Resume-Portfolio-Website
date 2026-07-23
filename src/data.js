@@ -1,7 +1,7 @@
 export const profile = {
   name: "Aryan Saini",
   title: "Web Developer | Tech Enthusiast",
-  photo: "/images/profile.jpeg",
+  photo: `${import.meta.env.BASE_URL}images/profile.jpeg`,
   about:
     "Motivated Computer Science undergraduate passionate about full-stack web development and problem-solving. Experienced in building web applications using React, Node.js, Express.js, and PostgreSQL through practical projects.",
 };
